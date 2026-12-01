@@ -33,6 +33,16 @@ or open **Plugins → Add plugin** and enter `dsh-memory-bank`, then restart DSH
 
 Requirements: DSH `>=0.2.1-rc.5 <0.3.0-0`, Node `>=20`. No dependencies, no build step, no install scripts.
 
+### Install this checkout (before the npm release)
+
+Until `dsh-memory-bank` is published to npm, install the working tree instead of a registry version — the plugin manager links the directory, so later edits are picked up on the next DSH restart:
+
+```bash
+dsh plugin --profile desktop add /absolute/path/to/dsh-memory-bank
+```
+
+Or point the plugin manager at the directory from **Plugins → Add plugin**. Replace it later with the registry version by removing the linked bundle first.
+
 ## What you get
 
 ### Runtime skill `memory-bank`
