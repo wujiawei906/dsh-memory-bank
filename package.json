@@ -1,0 +1,63 @@
+{
+  "name": "dsh-memory-bank",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness bundle that ships the memory-bank skill at runtime and adds three deterministic tools for auditing, scaffolding and restoring a budgeted memory-bank/ project-context directory.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "memory-bank",
+    "project-context",
+    "session-memory",
+    "agent-memory",
+    "skill",
+    "context-management",
+    "cordis"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "author": "wujiawei906",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wujiawei906/dsh-memory-bank.git"
+  },
+  "homepage": "https://github.com/wujiawei906/dsh-memory-bank#readme",
+  "bugs": {
+    "url": "https://github.com/wujiawei906/dsh-memory-bank/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.2.1-rc.5 <0.3.0-0",
+      "dshReleases": {
+        "0.2.1-rc.5": "compatible"
+      }
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
