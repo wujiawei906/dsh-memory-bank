@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Memory Bank",
+    "description": "Keeps a budgeted memory-bank/ directory of project context, architecture, decisions, tasks and changelog, so every new session restores the project in minutes instead of re-deriving it."
+  }
+}
