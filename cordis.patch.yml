@@ -1,0 +1,25 @@
+# The dsh-memory-bank bundle patch: one row, inserted over whatever layers came before it.
+#
+# The budget values below are copied from the memory-bank skill's appendix A (预算与压缩),
+# where they are the protocol's own caps rather than this plugin's opinion: they are what
+# keep the session-start digest small enough to read in minutes (100 lines of project
+# context, 150 of architecture, 60 of tasks, 15 Accepted ADRs, 10 changelog sections /
+# 200 changelog lines). They live here, beside the row, so a deployment can retune them
+# without touching code.
+#
+# A patch replaces the targeted row's whole `config`, so a profile overriding this row
+# must restate every key it means to keep.
+
+- insert:
+    - id: memory-bank
+      name: dsh-memory-bank
+      config:
+        directory: memory-bank
+        projectContextLines: 100
+        architectureLines: 150
+        tasksLines: 60
+        acceptedAdrs: 15
+        changelogSections: 10
+        changelogLines: 200
+        registerSkill: true
+        registerTools: true
